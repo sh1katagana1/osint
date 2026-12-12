@@ -4,7 +4,7 @@
 [Shodan](https://www.shodan.io/) \
 [Intel Techniques Search Tool](https://inteltechniques.com/tools/index.html) \
 [Hashtag search](https://www.hashatit.com/) \
-[Social Network Search](https://usersearch.org/) \
+[Social Network Search](https://usersearch.com/) \
 [Social Searcher](https://www.social-searcher.com/) \
 [OSINT Resource Search](https://www.toddington.com/resources/free-osint-resources-open-source-intelligence-search-tools-research-tools-online-investigation/) \
 [Board Search](https://boardreader.com/) \
